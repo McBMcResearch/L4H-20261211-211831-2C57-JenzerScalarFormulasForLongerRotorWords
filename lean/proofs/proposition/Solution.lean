@@ -846,7 +846,7 @@ private lemma scalarProjection_wordProd_eq
   simp only [listInversions_map_sort_eq, list_count_map_sort_eq]
   ring
 
-theorem wishpool_target_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   intro V _ _ _ q _ k _ B hBgrade hBsq hBanti θ
   dsimp only
   set indices := List.finRange k
